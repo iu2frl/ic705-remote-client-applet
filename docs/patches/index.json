@@ -12,7 +12,7 @@
                          "release":  {
                                          "name":  "705E140_20261119v14+net",
                                          "patch_file":  "705E140_net.json",
-                                         "patch_sha256":  "eb3dac0a2eb7f26e6908f30508300e0dd8912b7656401bd736d1adcf6275f8f5",
+                                         "patch_sha256":  "56998699809a55e7de1fc382279f50ecbbab101f843445862af642f05608c05e",
                                          "label":  "20261119v14+net",
                                          "date":  "2026-11-19",
                                          "title":  "IC-705 E 1.40 + app network/file/audio API",
@@ -23,8 +23,8 @@
                                                           "Supports the remote client and FTP apps",
                                                           "Includes upstream transverter, scope, extended TX and A/B boot features"
                                                       ],
-                                         "output_md5":  "7d0b11ca4f96c232a32362e3bb3dbc6e",
-                                         "output_main_md5":  "198368d36a8f7bb22058c0aa11f119e1",
+                                         "output_md5":  "b151a6b377414aed17a56bb63ab5b33a",
+                                         "output_main_md5":  "e46faab4a68256668e854110aced678c",
                                          "bootloader":  true,
                                          "tx_outside_amateur_bands":  true
                                      }
