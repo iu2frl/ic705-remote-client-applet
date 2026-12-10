@@ -12,7 +12,7 @@ by the publishing script, in UTC; it is not the app compilation time.
 
 ## Installation
 
-1. Obtain the official **IC-705 E 1.40 `705E140.dat`** from Icom yourself.
+1. Obtain the official **IC-705 E 1.41 `705E141.dat`** from Icom yourself.
    Other regions, versions and radios are not supported by these apps.
 2. Open the web patcher, read its warnings, accept the liability disclaimer,
    select your official file, and build
@@ -22,7 +22,7 @@ by the publishing script, in UTC; it is not the app compilation time.
    this release also replaces the bootloader, and loss of power while writing it
    can require external flash recovery.
    - **IMPORTANT:** if you already have a modified firmware, ensure to install this 
-   firmware only when the official 1.40 version is running on the device, do not
+   firmware only when the official 1.41 version is running on the device, do not
    flash it from a modded firmware or you'll lose access to the original one.
 4. Copy [rsba1.app](docs/apps/rsba1.app) and [ftp.app](docs/apps/ftp.app) to
    `\IC-705\Apps\` on the SD card.
